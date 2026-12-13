@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #333;
+  line-height: 1.5;
+  padding: 24px 8px;
+}
+
+li {
+  margin-bottom: 1em;
+}
+
+li > time,
+footer {
+  font-weight: bold;
+}
+
+hgroup,
+#img-caption,
+#tribute-info h2,
+footer {
+  text-align: center;
+}
+
+#main {
+  background-color: #eee;
+  border-radius: 4px;
+  padding: 3em 1em 2.25em;
+}
+
+#title {
+  font-size: 2.25rem;
+  margin-bottom: 0.6em;
+}
+
+#img-div {
+  background-color: white;
+  margin: 16px auto;
+  padding: 1em;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1em auto;
+}
+
+#tribute-info h2 {
+  font-size: 1.15rem;
+  margin-block: 3em 2.5em;
+}
+
+#tribute-info ul,
+#tribute-info figure {
+  width: 65%;
+  max-width: 65ch;
+  margin-inline: auto;
+}
+
+#tribute-info figure {
+  font-style: italic;
+}
+
+#tribute-info figure > blockquote {
+  margin: 3em -1em 1em;
+}
+
+#tribute-info figure > figcaption {
+  margin-left: -1em;
+}
+
+footer {
+  font-size: 1.175rem;
+  margin-top: 2.5em;
+}
+
+#tribute-link {
+  color: hsl(240 90% 70%);
+}
+
+#tribute-link:visited {
+  color: hsl(270 30% 60%);
+}
