@@ -10,12 +10,13 @@ The goal of this repository is to document my learning journey, practice my prog
 
 #### Responsive Web Design
 - [x] Survey Form
+- [x] Page of Playing Cards
 
 ### Archived
 
 #### Responsive Web Design
 - [x] Survey Form
-
+- [x] Tribute Page
 
 ## Technologies
 - HTML5
