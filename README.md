@@ -11,6 +11,7 @@ The goal of this repository is to document my learning journey, practice my prog
 #### Responsive Web Design
 - [x] Survey Form
 - [x] Page of Playing Cards
+- [x] Book Inventory App
 
 ### Archived
 
