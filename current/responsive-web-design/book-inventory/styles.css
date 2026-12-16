@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+table {
+  width: 80vw;
+  max-width: 800px;
+  margin: auto;
+  border-collapse: collapse;
+  font-size: 1.025rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+caption > h1 {
+  text-align: left;
+}
+
+th, td {
+  padding: 0.4em 1em;
+}
+
+span {
+  display: inline-block;
+}
+
+/* Row backgrounds */
+
+th {
+  background-image: linear-gradient(hsl(195 90% 85%), hsl(195 90% 75%)); 
+}
+
+tr[class="read"] {
+  background-image: linear-gradient(hsl(120 100% 90%), hsl(120 100% 80%));
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(hsl(120 20% 95%), hsl(120 20% 85%));
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(hsl(40 100% 90%), hsl(40 100% 80%));
+}
+
+/* Status and Rate columns */
+
+span[class="status"],
+span[class^="rate"] {
+  width: 80%;
+  height: 24px;
+  border-radius: 9999px;
+  padding: 0.05em 0.5em;
+  line-height: 24px;
+}
+
+tr[class="read"] span[class="status"] {
+  border: 2px solid hsl(120 65% 50%);
+  background-image: linear-gradient(hsl(120 75% 70%), hsl(120 75% 50%));
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 2px solid hsl(5 80% 50%);
+  background-image: linear-gradient(hsl(5 100% 70%), hsl(5 100% 50%));
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 2px solid hsl(40 80% 45%);
+  background-image: linear-gradient(hsl(40 90% 75%), hsl(40 90% 55%));
+}
+
+span[class^="rate"] > span {
+  width: 16px;
+  height: 16px;
+  margin: -0.75px;
+  border: 2px solid hsl(0 0% 50%);
+  border-radius: 50%;
+  vertical-align: middle;
+  background-color: hsl(0 0% 100%);
+}
+
+span[class~="one"] span:first-child {
+  background-image: linear-gradient(hsl(50 100% 70%), hsl(50 100% 50%));
+}
+
+span[class~="two"] span:nth-child(-n + 2) {
+  background-image: linear-gradient(hsl(50 100% 70%), hsl(50 100% 50%));
+}
+
+span[class~="three"] span {
+  background-image: linear-gradient(hsl(50 100% 70%), hsl(50 100% 50%));
+}
