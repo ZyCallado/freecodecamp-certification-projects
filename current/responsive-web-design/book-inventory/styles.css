@@ -16,7 +16,8 @@ caption > h1 {
   text-align: left;
 }
 
-th, td {
+th,
+td {
   padding: 0.4em 1em;
 }
 
