@@ -1,8 +1,8 @@
 # freeCodeCamp Certification Projects
 
-This repository contains the certification projects I completed while working through the freeCodeCamp curriculum.
+This repository contains my solutions to the certification projects I completed while working through the freeCodeCamp curriculum.
 
-The goal of this repository is to document my learning journey, practice my programming skills, and showcase the projects I build along the way.
+The goal of this repository is to document my learning journey, strengthen my programming skills, and showcase the projects I build along the way.
 
 ## Certifications & Projects
 
@@ -27,10 +27,10 @@ The goal of this repository is to document my learning journey, practice my prog
 
 ## About
 
-All projects in this repository are part of my learning journey through freeCodeCamp.
+All projects in this repository are my own implementations of the challenges provided by freeCodeCamp as part of my learning journey.
 
 **freeCodeCamp Profile:** [zycallado](https://www.freecodecamp.org/zycallado)
 
 ---
 
-**Note:** The web designs in these projects are my attempts to recreate the examples provided by freeCodeCamp as part of my learning process.
+**Note:** The web designs in these projects are my attempts to recreate the examples and requirements provided by freeCodeCamp. Each project represents my understanding and application of the concepts I've learned throughout the curriculum.
