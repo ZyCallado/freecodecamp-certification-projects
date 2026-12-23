@@ -6,7 +6,7 @@ The goal of this repository is to document my learning journey, practice my prog
 
 ## Certifications & Projects
 
-### Current
+### Current Coursework
 
 #### Responsive Web Design
 - [x] Survey Form
@@ -14,9 +14,9 @@ The goal of this repository is to document my learning journey, practice my prog
 - [x] Book Inventory App
 - [x] Technical Documentation Page
 
-### Archived
+### Archived Coursework
 
-#### Responsive Web Design
+#### Legacy Responsive Web Design V8
 - [x] Survey Form
 - [x] Tribute Page
 - [x] Technical Documentation Page
