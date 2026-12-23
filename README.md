@@ -12,12 +12,14 @@ The goal of this repository is to document my learning journey, practice my prog
 - [x] Survey Form
 - [x] Page of Playing Cards
 - [x] Book Inventory App
+- [x] Technical Documentation Page
 
 ### Archived
 
 #### Responsive Web Design
 - [x] Survey Form
 - [x] Tribute Page
+- [x] Technical Documentation Page
 
 ## Technologies
 - HTML5
