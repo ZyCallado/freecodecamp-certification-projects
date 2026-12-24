@@ -6,24 +6,12 @@ The goal of this repository is to document my learning journey, strengthen my pr
 
 ## Certifications & Projects
 
-### Current Coursework
-
-#### Responsive Web Design
+### Responsive Web Design (HTML & CSS)
 - [x] Survey Form
 - [x] Page of Playing Cards
+- [x] Tribute Page
 - [x] Book Inventory App
 - [x] Technical Documentation Page
-
-### Archived Coursework
-
-#### Legacy Responsive Web Design V8
-- [x] Survey Form
-- [x] Tribute Page
-- [x] Technical Documentation Page
-
-## Technologies
-- HTML5
-- CSS3
 
 ## About
 
