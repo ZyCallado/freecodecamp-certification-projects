@@ -12,6 +12,8 @@ The goal of this repository is to document my learning journey, strengthen my pr
 - [x] Tribute Page
 - [x] Book Inventory App
 - [x] Technical Documentation Page
+- [ ] Product Landing Page
+- [ ] Personal Portfolio Webpage
 
 ## About
 
